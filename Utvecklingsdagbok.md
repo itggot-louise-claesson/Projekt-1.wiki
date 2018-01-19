@@ -6,7 +6,7 @@
 
 
 ### Vad har du lärt dig/vad var svårt?
-Jag har lärt mig att skapa en github-konto och det är svårt att förstå hur git och github fungerar.
+Jag har lärt mig att skapa en github-konto och det var svårt att förstå hur git och github fungerar.
 
 
 ### Vad ska du göra nästa gång?
