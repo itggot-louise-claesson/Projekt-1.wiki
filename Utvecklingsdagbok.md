@@ -1,3 +1,14 @@
+# 2018-01-26
+
+### Vad har jag gjort idag?
+Jag har börjat skapa min hemsida, lagt in en header och strukturerat upp gridsystemet.
+
+### Vad har du lärt dig/vad var svårt?
+Inget särskilt.
+
+### Vad ska du göra nästa gång?
+Fortsätta med hemsidan
+
 # 2018-01-19
 
 ### Vad har jag gjort idag?
@@ -11,3 +22,4 @@ Jag har lärt mig att skapa en github-konto och det var svårt att förstå hur 
 
 ### Vad ska du göra nästa gång?
 Jag ska ta fram en övergripande css-fil och ska börja skapa en header och en meny.
+
