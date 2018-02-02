@@ -4,7 +4,7 @@
 Skapat en logga och början till meny.
 
 ### Vad har du lärt dig/vad var svårt?
-Har inte lärt mig något nytt, det som var svårt var att komma ihåg småsaker.
+Jag har lärt mig att t.ex. "menu" har en förinställd "margin", det som var svårt var att komma ihåg småsaker.
 
 ### Vad ska du göra nästa gång?
 Fortsätta med de olika delar av min förstasida.
