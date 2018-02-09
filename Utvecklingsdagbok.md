@@ -1,3 +1,14 @@
+# 2018-02-05
+
+### Vad har jag gjort idag?
+Jag har fortsatt med min första-sida och är nästan färdig med grunden, sedan är det bara finslip efter det.
+
+### Vad har du lärt dig/vad var svårt?
+Jag har lärt mig att "p" har en egen förinställd margin och det tyckte jag var svårt att lista ut.
+
+### Vad ska du göra nästa gång?
+Nästa gång ska jag göra de olika sidorna till menyn, framförallt börja skissa på dem.
+
 # 2018-02-02
 
 ### Vad har jag gjort idag?
