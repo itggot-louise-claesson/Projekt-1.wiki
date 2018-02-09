@@ -1,3 +1,14 @@
+# 2018-02-09
+
+### Vad har jag gjort idag?
+Jag har gjort klart skisserna till de andra länkarna, fixat till färgen och centrerat texterna.
+
+### Vad har du lärt dig/vad var svårt?
+Jag har lärt mig att vilka färger som man ska ha vit text till och vilken man ska ha svart till.
+
+### Vad ska du göra nästa gång?
+Göra klart förstasidan helt och hållet och börja på nästa i menyn.
+
 # 2018-02-05
 
 ### Vad har jag gjort idag?
