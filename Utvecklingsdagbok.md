@@ -1,3 +1,14 @@
+# 2018-02-15
+
+### Vad har jag gjort idag?
+Gjort grunden till alla sidor, satt mest med footern. Min plan förra veckan blev inte so mtänkt så jag glömde mallen till förstasidan i skolan och fick då fortsätta smått på de andra.
+
+### Vad har du lärt dig/vad var svårt?
+Jag har inte lärt mig något nytt idag och jag tyckte ingenting var svårt.
+
+### Vad ska du göra nästa gång?
+Fortsätta med de andra sidorna då mallen till förstasidan fortfarande är i skolan.
+
 # 2018-02-09
 
 ### Vad har jag gjort idag?
