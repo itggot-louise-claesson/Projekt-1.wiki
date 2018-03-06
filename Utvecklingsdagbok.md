@@ -1,3 +1,17 @@
+# 2018-03-06
+
+Har tyvärr glömt av att skriva i utvecklingsdagboken de senaste 3 gångerna...
+
+### Vad har jag gjort idag?
+Gjort klart "boka" + "konto" sidan helt och hållet och är snart klar med huvudsidan.
+
+### Vad har du lärt dig/vad var svårt?
+Har inte lärt mig något nytt, var svårt att komma ihåg vissa grejer bara.
+
+### Vad ska du göra nästa gång?
+Göra klart huvudsidan + "priser" sidan!
+
+
 # 2018-02-15
 
 ### Vad har jag gjort idag?
