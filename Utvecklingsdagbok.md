@@ -1,3 +1,14 @@
+# 2018-03-16
+
+### Vad har jag gjort idag?
+Försökt samla all css-kod i en och samma fil.
+
+### Vad har du lärt dig/vad var svårt?
+Jag tyckte i princip allt var svårt och anser inte att jag har lärt mig något.
+
+### Vad ska du göra nästa gång?
+Försöka fixa alla problem som uppstod.
+
 # 2018-03-06
 
 Har tyvärr glömt av att skriva i utvecklingsdagboken de senaste 3 gångerna...
